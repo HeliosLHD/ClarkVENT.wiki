@@ -1,3 +1,5 @@
+![](https://github.com/HeliosLHD/ClarkVENT/blob/master/Pictures/Assembly.jpg)
+
 # Welcome to the ClarkVENT wiki!
 
 This is a completely open-source project with no warranties or fit-for-use statement of any kind expressed or implied.  This is simply something I'm trying with materials around the house in hope that my family or anyone else never needs to use it.
