@@ -1,0 +1,2 @@
+# 8 April 2020
+I received the stepper motor and Pi hat yesterday from Adafruit.  Test fit the HVLP to the inlet and proofed the sequencer acting to modulate airflow.  If all goes as planned, I have a completed mechanical assembly today and will start on electronics and programming as time allows.
