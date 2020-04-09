@@ -1,4 +1,4 @@
-# Starting from scratch
+# Starting from nothing - Python3
 Clean Raspbian install https://www.raspberrypi.org/downloads/
 
 config via wired ethernet, set new default password, localization and update
