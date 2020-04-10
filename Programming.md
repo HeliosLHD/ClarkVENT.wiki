@@ -13,3 +13,5 @@ https://www.waveshare.com/wiki/5inch_HDMI_LCD
 https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/overview
 start hacking with motorkit 
 `python3` to run program
+
+## make sure to release() the stepper when done, or it will get HOT.
